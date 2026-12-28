@@ -42,15 +42,13 @@ function jh_disabled_more_plugins_render() {
             'name'        => __( 'Notifex Order Alerts & Upsells for WooCommerce', 'disabled-source-disabled-right-click-and-content-protection' ),
             'slug'        => 'notifex-order-alerts-upsells-for-woocommerce',
             'file'        => 'notifex-order-alerts-upsells-for-woocommerce.php',
-            'description' => __( 'Enhance your store sales with order notifications sent directly to Google Sheets, Slack, or Webhooks. Plus, set up conversion-boosting cart and checkout upsell popups!', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'description' => __( 'Send order alerts to Google Sheets, Slack or Webhooks, and add cart and checkout upsell popups.', 'disabled-source-disabled-right-click-and-content-protection' ),
             'category'    => 'WooCommerce',
             'icon_svg'    => '<svg class="plugin-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path><path d="M12 2v2"></path><path d="m19 4-1 1"></path><path d="m5 4 1 1"></path></svg>',
             'gradient'    => 'linear-gradient(135deg, #f43f5e 0%, #fb7185 100%)',
             'features'    => array(
                 __( 'Real-time Webhook & Slack alerts', 'disabled-source-disabled-right-click-and-content-protection' ),
                 __( 'Direct integration with Google Sheets', 'disabled-source-disabled-right-click-and-content-protection' ),
-                __( 'Custom cart & checkout upsell triggers', 'disabled-source-disabled-right-click-and-content-protection' ),
-                __( 'Seamless conversion tracking metrics', 'disabled-source-disabled-right-click-and-content-protection' ),
             ),
             'wporg_url'   => 'https://wordpress.org/plugins/notifex-order-alerts-upsells-for-woocommerce/',
             'settings_url'=> admin_url( 'admin.php?page=wconu-settings' )
@@ -59,15 +57,13 @@ function jh_disabled_more_plugins_render() {
             'name'        => __( 'Admin Login URL Change', 'disabled-source-disabled-right-click-and-content-protection' ),
             'slug'        => 'admin-login-url-change',
             'file'        => 'admin-login-url-change.php',
-            'description' => __( 'Protect your site from brute-force login attacks by replacing wp-admin and wp-login.php with a custom, secure slug. Keeps hackers in the dark!', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'description' => __( 'Replace wp-admin and wp-login.php with a custom login URL to deter brute-force attacks.', 'disabled-source-disabled-right-click-and-content-protection' ),
             'category'    => 'Security',
             'icon_svg'    => '<svg class="plugin-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>',
             'gradient'    => 'linear-gradient(135deg, #0284c7 0%, #38bdf8 100%)',
             'features'    => array(
                 __( 'Rename wp-login.php & wp-admin', 'disabled-source-disabled-right-click-and-content-protection' ),
-                __( 'Brute force stealth defense shield', 'disabled-source-disabled-right-click-and-content-protection' ),
                 __( 'Custom redirection for unauthorized access', 'disabled-source-disabled-right-click-and-content-protection' ),
-                __( 'Super lightweight & fast configuration', 'disabled-source-disabled-right-click-and-content-protection' ),
             ),
             'wporg_url'   => 'https://wordpress.org/plugins/admin-login-url-change/',
             'settings_url'=> admin_url( 'admin.php?page=admin-login-url-change' )
@@ -76,18 +72,76 @@ function jh_disabled_more_plugins_render() {
             'name'        => __( 'HTML Tag and Class Replace', 'disabled-source-disabled-right-click-and-content-protection' ),
             'slug'        => 'html-tag-and-class-replace',
             'file'        => 'html-tag-and-class-replace.php',
-            'description' => __( 'Modify HTML tags and CSS classes easily across your WordPress website without touching any code. Excellent for improving SEO structures and fixing layout styling on the fly.', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'description' => __( 'Change HTML tags and CSS classes across your website without touching any code.', 'disabled-source-disabled-right-click-and-content-protection' ),
             'category'    => 'Developer Tool',
             'icon_svg'    => '<svg class="plugin-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline><line x1="14" y1="4" x2="10" y2="20"></line></svg>',
             'gradient'    => 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
             'features'    => array(
                 __( 'Replace any HTML tags dynamically', 'disabled-source-disabled-right-click-and-content-protection' ),
                 __( 'Rename or swap CSS classes in bulk', 'disabled-source-disabled-right-click-and-content-protection' ),
-                __( 'Apply rules specifically to Header or Footer', 'disabled-source-disabled-right-click-and-content-protection' ),
-                __( 'Ultra lightweight & SEO friendly execution', 'disabled-source-disabled-right-click-and-content-protection' ),
             ),
             'wporg_url'   => 'https://wordpress.org/plugins/html-tag-and-class-replace/',
             'settings_url'=> admin_url( 'options-general.php?page=html-tag-and-class-replace' )
+        ),
+        'bookelvia' => array(
+            'name'        => __( 'Bookelvia', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'slug'        => 'bookelvia',
+            'file'        => 'bookelvia.php',
+            'description' => __( 'Take appointments and sell event tickets on your website, with live availability.', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'category'    => 'Booking',
+            'icon_svg'    => '<svg class="plugin-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><polyline points="9 16 11 18 15 14"></polyline></svg>',
+            'gradient'    => 'linear-gradient(135deg, #4338ca 0%, #818cf8 100%)',
+            'features'    => array(
+                __( 'Appointments with staff & smart time slots', 'disabled-source-disabled-right-click-and-content-protection' ),
+                __( 'Event tickets with one-click check-in', 'disabled-source-disabled-right-click-and-content-protection' ),
+            ),
+            'wporg_url'   => 'https://wordpress.org/plugins/bookelvia/',
+            'settings_url'=> admin_url( 'admin.php?page=bookelvia' )
+        ),
+        'assisthub-checkout-failure-monitor' => array(
+            'name'        => __( 'Assisthub Checkout Failure Monitor', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'slug'        => 'assisthub-checkout-failure-monitor',
+            'file'        => 'assisthub-checkout-failure-monitor.php',
+            'description' => __( 'Track failed orders, payment failures and checkout errors, and get alerts when they spike.', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'category'    => 'WooCommerce',
+            'icon_svg'    => '<svg class="plugin-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>',
+            'gradient'    => 'linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%)',
+            'features'    => array(
+                __( 'Failed order & payment tracking', 'disabled-source-disabled-right-click-and-content-protection' ),
+                __( 'Success & failure rates for each gateway', 'disabled-source-disabled-right-click-and-content-protection' ),
+            ),
+            'wporg_url'   => 'https://wordpress.org/plugins/assisthub-checkout-failure-monitor/',
+            'settings_url'=> admin_url( 'admin.php?page=cmfwc-monitor' )
+        ),
+        'lazy-load-images-and-background-images' => array(
+            'name'        => __( 'Lazy load images and background images', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'slug'        => 'lazy-load-images-and-background-images',
+            'file'        => 'background-and-image-lazy-load.php',
+            'description' => __( 'Delay off-screen images, backgrounds and iframes until visitors scroll near them.', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'category'    => 'Performance',
+            'icon_svg'    => '<svg class="plugin-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>',
+            'gradient'    => 'linear-gradient(135deg, #2563eb 0%, #60a5fa 100%)',
+            'features'    => array(
+                __( 'Lazy load images, backgrounds & iframes', 'disabled-source-disabled-right-click-and-content-protection' ),
+                __( 'Works with Elementor & the block editor', 'disabled-source-disabled-right-click-and-content-protection' ),
+            ),
+            'wporg_url'   => 'https://wordpress.org/plugins/lazy-load-images-and-background-images/',
+            'settings_url'=> admin_url( 'admin.php?page=bgimglazy' )
+        ),
+        'twinpost' => array(
+            'name'        => __( 'Twinpost – Duplicate Posts, Pages & CPTs', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'slug'        => 'twinpost',
+            'file'        => 'twinpost.php',
+            'description' => __( 'Duplicate posts, pages and custom post types in one click, in bulk or from the editor.', 'disabled-source-disabled-right-click-and-content-protection' ),
+            'category'    => 'Productivity',
+            'icon_svg'    => '<svg class="plugin-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>',
+            'gradient'    => 'linear-gradient(135deg, #0d9488 0%, #3b82f6 100%)',
+            'features'    => array(
+                __( 'One-click duplicate from the post list', 'disabled-source-disabled-right-click-and-content-protection' ),
+                __( 'Bulk duplicate with a progress bar', 'disabled-source-disabled-right-click-and-content-protection' ),
+            ),
+            'wporg_url'   => 'https://wordpress.org/plugins/twinpost/',
+            'settings_url'=> admin_url( 'options-general.php?page=twinpost' )
         ),
     );
 
@@ -99,9 +153,8 @@ function jh_disabled_more_plugins_render() {
         <div class="wp-header-end" style="display: none;"></div>
         <div class="jh-more-plugins-header">
             <div class="jh-header-content">
-                <span class="jh-badge-top"><?php esc_html_e('Exclusive Recommendations', 'disabled-source-disabled-right-click-and-content-protection' ); ?></span>
                 <h1><?php esc_html_e('Expand Your WordPress Capabilities', 'disabled-source-disabled-right-click-and-content-protection' ); ?></h1>
-                <p><?php esc_html_e('Supercharge WooCommerce sales, harden login page security, and automate workflows with our hand-crafted plugins.', 'disabled-source-disabled-right-click-and-content-protection' ); ?></p>
+                <p><?php esc_html_e('More free plugins from the same developer for bookings, WooCommerce, security and speed.', 'disabled-source-disabled-right-click-and-content-protection' ); ?></p>
             </div>
         </div>
 
@@ -142,16 +195,12 @@ function jh_disabled_more_plugins_render() {
                             <span class="jh-plugin-cat"><?php echo esc_html( $data['category'] ); ?></span>
                             <h3><?php echo esc_html( $data['name'] ); ?></h3>
                         </div>
-                        <span class="jh-plugin-status-badge <?php echo esc_attr( $status_class ); ?>">
-                            <?php echo esc_html( $status_label ); ?>
-                        </span>
                     </div>
 
                     <div class="jh-plugin-card-body">
                         <p class="jh-plugin-desc"><?php echo esc_html( $data['description'] ); ?></p>
                         
                         <div class="jh-plugin-features">
-                            <h4><?php esc_html_e('Key Features & Benefits:', 'disabled-source-disabled-right-click-and-content-protection' ); ?></h4>
                             <ul>
                                 <?php foreach ( $data['features'] as $feature ) : ?>
                                     <li>
@@ -171,6 +220,9 @@ function jh_disabled_more_plugins_render() {
                             <?php esc_html_e('Learn More', 'disabled-source-disabled-right-click-and-content-protection' ); ?>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="external-link-icon"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
                         </a>
+                        <span class="jh-plugin-status-badge <?php echo esc_attr( $status_class ); ?>">
+                            <?php echo esc_html( $status_label ); ?>
+                        </span>
                     </div>
                 </div>
                 <?php

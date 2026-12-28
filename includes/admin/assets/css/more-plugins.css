@@ -9,10 +9,10 @@
 .jh-more-plugins-header {
     position: relative;
     background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-    border-radius: 16px;
-    padding: 50px 40px;
+    border-radius: 12px;
+    padding: 24px;
     overflow: hidden;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.15), 0 8px 10px -6px rgba(15, 23, 42, 0.15);
     border: 1px solid rgba(255, 255, 255, 0.08);
 }
@@ -42,51 +42,37 @@
 .jh-header-content {
     position: relative;
     z-index: 2;
-    max-width: 700px;
-}
-
-.jh-badge-top {
-    display: inline-block;
-    background: rgba(99, 102, 241, 0.15);
-    color: #a5b4fc;
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    padding: 6px 14px;
-    border-radius: 9999px;
-    margin-bottom: 16px;
-    border: 1px solid rgba(99, 102, 241, 0.25);
 }
 
 .jh-header-content h1 {
     color: #ffffff;
-    font-size: 32px;
-    font-weight: 800;
+    font-size: 22px;
+    font-weight: 700;
     line-height: 1.2;
-    margin: 0 0 12px 0;
+    padding: 0;
+    margin: 0 0 6px 0;
     letter-spacing: -0.5px;
 }
 
 .jh-header-content p {
     color: #94a3b8;
-    font-size: 16px;
-    line-height: 1.6;
+    font-size: 14px;
+    line-height: 1.5;
     margin: 0;
 }
 
 /* Grid Layout */
 .jh-plugins-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-    gap: 25px;
-    margin-bottom: 40px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
 }
 
 /* Plugin Card */
 .jh-plugin-card {
     background: #ffffff;
-    border-radius: 16px;
+    border-radius: 12px;
     border: 1px solid #e2e8f0;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
     display: flex;
@@ -97,8 +83,8 @@
 }
 
 .jh-plugin-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px -4px rgba(0, 0, 0, 0.1);
     border-color: #cbd5e1;
 }
 
@@ -107,24 +93,23 @@
     border-color: rgba(34, 197, 94, 0.3);
 }
 .jh-plugin-card.jh-status-active:hover {
-    box-shadow: 0 20px 25px -5px rgba(34, 197, 94, 0.08), 0 8px 10px -6px rgba(34, 197, 94, 0.08);
+    box-shadow: 0 6px 12px -4px rgba(34, 197, 94, 0.15);
     border-color: rgba(34, 197, 94, 0.5);
 }
 
 /* Card Header */
 .jh-plugin-card-header {
-    padding: 24px;
+    padding: 16px 16px 0;
     display: flex;
     align-items: center;
-    gap: 16px;
-    border-bottom: 1px solid #f1f5f9;
+    gap: 12px;
     position: relative;
 }
 
 .jh-plugin-icon-box {
-    width: 52px;
-    height: 52px;
-    border-radius: 12px;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -134,8 +119,8 @@
 }
 
 .plugin-icon-svg {
-    width: 26px;
-    height: 26px;
+    width: 20px;
+    height: 20px;
     stroke-width: 2.2;
 }
 
@@ -151,27 +136,23 @@
     letter-spacing: 0.5px;
     color: #64748b;
     display: block;
-    margin-bottom: 4px;
+    margin-bottom: 2px;
 }
 
 .jh-plugin-title-box h3 {
     margin: 0;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 700;
     color: #0f172a;
     line-height: 1.3;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }
 
 .jh-plugin-status-badge {
-    position: absolute;
-    top: 24px;
-    right: 24px;
+    margin-left: auto;
+    white-space: nowrap;
     font-size: 10px;
     font-weight: 700;
-    padding: 4px 10px;
+    padding: 3px 8px;
     border-radius: 9999px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
@@ -197,30 +178,21 @@
 
 /* Card Body */
 .jh-plugin-card-body {
-    padding: 24px;
+    padding: 12px 16px 16px;
     flex-grow: 1;
     display: flex;
     flex-direction: column;
 }
 
 .jh-plugin-desc {
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.5;
     color: #475569;
-    margin: 0 0 20px 0;
+    margin: 0 0 12px 0;
 }
 
 .jh-plugin-features {
     margin-top: auto;
-}
-
-.jh-plugin-features h4 {
-    font-size: 12px;
-    font-weight: 700;
-    text-transform: uppercase;
-    color: #64748b;
-    margin: 0 0 10px 0;
-    letter-spacing: 0.5px;
 }
 
 .jh-plugin-features ul {
@@ -235,7 +207,7 @@
     gap: 8px;
     font-size: 13px;
     color: #334155;
-    margin-bottom: 8px;
+    margin-bottom: 4px;
     line-height: 1.4;
 }
 
@@ -253,12 +225,11 @@
 
 /* Card Footer */
 .jh-plugin-card-footer {
-    padding: 20px 24px 24px 24px;
+    padding: 12px 16px;
     border-top: 1px solid #f1f5f9;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 12px;
+    gap: 8px;
     background: #fafafa;
 }
 
@@ -281,7 +252,6 @@
     background-color: #ffffff;
     border-color: #cbd5e1;
     color: #0f172a;
-    width: 60%;
 }
 
 .jh-btn-install:hover {
@@ -293,7 +263,6 @@
 .jh-btn-activate {
     background-color: #6366f1;
     color: #ffffff;
-    width: 60%;
     box-shadow: 0 4px 10px rgba(99, 102, 241, 0.2);
 }
 
@@ -306,7 +275,6 @@
 .jh-btn-configure {
     background-color: #22c55e;
     color: #ffffff;
-    width: 60%;
     box-shadow: 0 4px 10px rgba(34, 197, 94, 0.2);
 }
 
@@ -335,6 +303,16 @@
 
 .jh-btn-link:hover .external-link-icon {
     transform: translate(2px, -2px);
+}
+
+.jh-plugin-card-footer .jh-btn {
+    font-size: 12px;
+    padding: 8px 12px;
+    white-space: nowrap;
+}
+
+.jh-plugin-card-footer .jh-btn-link {
+    padding: 8px 4px;
 }
 
 /* Footer Box Custom Development Banner */
@@ -413,15 +391,30 @@
 }
 
 /* Animations & Responsive design */
+@media (min-width: 1700px) {
+    .jh-plugins-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1280px) {
+    .jh-plugins-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 @media (max-width: 768px) {
+    .jh-plugins-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
     .jh-more-plugins-header {
-        padding: 30px 20px;
+        padding: 20px;
     }
     .jh-header-content h1 {
-        font-size: 24px;
+        font-size: 20px;
     }
     .jh-header-content p {
-        font-size: 14px;
+        font-size: 13px;
     }
     .jh-footer-box-content {
         padding: 24px;
